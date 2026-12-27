@@ -1,0 +1,6 @@
+{
+  "name": "TestPilot QA",
+  "description": "Enterprise Mobile and Web Test Automation SaaS platform with live test execution, APK analysis, test cases, and real-time QA reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
